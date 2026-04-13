@@ -1,0 +1,12 @@
+type Order = 
+ record {
+   id: nat;
+   mobile: text;
+   name: text;
+   orderDetails: text;
+   timestamp: int;
+ };
+service : {
+  getOrders: () -> (vec Order) query;
+  submitOrder: (name: text, mobile: text, orderDetails: text) -> (bool);
+}

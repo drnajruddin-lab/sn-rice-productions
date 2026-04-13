@@ -1,0 +1,23 @@
+{
+  "overview": "A Hindi-language agricultural marketing website for Siddharth Nagar Rice Productions featuring a video hero, farm and production galleries, order form with backend storage, UPI payment display, and WhatsApp/social integration.",
+  "features": [
+    "Full-viewport video header with rice field background",
+    "Farm gallery and production process sections with Hindi text",
+    "Order form that stores submissions in backend",
+    "UPI payment info and QR code display",
+    "Floating WhatsApp button",
+    "Instagram and YouTube social links",
+    "Web Share API integration",
+    "Fully Hindi UI with green agricultural theme"
+  ],
+  "category": "business",
+  "tags": [
+    "hindi",
+    "agriculture",
+    "rice",
+    "business",
+    "landing-page",
+    "order-form"
+  ],
+  "last_updated": "2026-04-13T11:16:58.976Z"
+}
